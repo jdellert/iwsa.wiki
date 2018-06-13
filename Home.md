@@ -10,6 +10,6 @@ Most relevant pieces of information for **new users**:
 
 ***
 
-General information about all ***executable programs*** packaged with IWSA:
-* main `iwsa` package (Tools for processing and model inspection)
-* `iwsa.eval` package (additional tools for evaluation)
+General information about all **executable programs** packaged with IWSA:
+* main package (`iwsa`, tools for processing and model inspection)
+* evaluation package (`iwsa.eval`, additional tools for evaluation)
