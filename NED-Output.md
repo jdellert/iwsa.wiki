@@ -1,4 +1,4 @@
-A very quick way to check whether IWSA is able to correctly interpret a CLDF file is to let it output the (normalized) edit distances for all word pairs in the database which are assigned to the same concept.
+A very quick way to check whether IWSA is able to correctly interpret a CLDF file is to let it output the (normalized) edit distances for all word pairs in the database which are assigned to the same concept. This is very quick, because no information or sound correspondence models need to be inferred.
 
 This is done by running **de.jdellert.iwsa.ConceptLevelEditDistanceOutput**: 
 `$ java -cp bin de.jdellert.iwsa.ConceptLevelEditDistanceOutput northeuralex-cldf.csv` 
