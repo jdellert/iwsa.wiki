@@ -4,5 +4,5 @@ IWSA is designed to support any wordlist data which is distributed in a [CLDF](h
 
 If you are only interested in a subset of the NorthEuraLex data (e.g. only the Germanic languages or only verbs), it is recommended to extract the relevant part in a preprocessing step using e.g. standard Unix tools. For instance, extracting only the English and German data from the NorthEuraLex dumpfile would work like this:
 
-`$ head -n 1 northeuralex-cldf.csv > northeuralex-deu-eng.tsv`
+`$ head -n 1 northeuralex-cldf.csv > northeuralex-deu-eng.tsv`  
 `$ grep -P "^eng|^deu" northeuralex-cldf.csv >> northeuralex-deu-eng.tsv`
