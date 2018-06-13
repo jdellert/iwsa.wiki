@@ -1,4 +1,4 @@
-This page describes the usage of all the executable programs in IWSA's `main` package.
+This page describes the usage of all the executable programs in IWSA's main package.
 
 ConceptLevelEditDistanceOutput <CLDF file>
 ------------------------------------------
