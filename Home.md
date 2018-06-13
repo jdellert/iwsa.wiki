@@ -6,6 +6,7 @@ Most relevant pieces of information for **new users**:
 * [Getting and compiling IWSA](First-Steps)
 * [Getting test data](Test-Data)
 * [Getting edit distance values](NED-Output)
+* [Extracting and inspecting information models](Information-Models)
 * [Inferring correspondence models and getting IWDSC values](IWDSC-Output)
 * [Printing out the Distances for a Subset of the Data](Distances-for-Testset)
 
