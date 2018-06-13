@@ -9,4 +9,7 @@ Alternatively, you can also download all the files as a ZIP file [here](https://
 Building IWSA
 -------------
 IWSA is written entirely in Java 8 without any external dependencies. It comes with an ANT buildfile, so getting the code compiled an runnable (provided you have a suitable JDK and Ant installed) should be as easy as this:
+
 `/your/path/to/iwsa$ ant build`
+
+Depending on the current state of development, there might be some warnings, but you should receive a `BUILD SUCCESSFUL` message in less than a minute.
